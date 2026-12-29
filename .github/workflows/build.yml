@@ -9,8 +9,13 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - uses: gradle/gradle-build-action@v3
-      - run: gradle build --no-daemon
+      - uses: gradle/actions/setup-gradle@v4
+      - run: |
+          if [ ! -f ./gradlew ]; then
+            gradle wrapper --gradle-version 8.10.2 --distribution-type bin
+          fi
+          chmod +x gradlew
+          ./gradlew build --no-daemon
       - uses: actions/upload-artifact@v4
         with:
           name: mod-jar
