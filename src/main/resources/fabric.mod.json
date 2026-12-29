@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mobmoney",
+  "version": "1.0.0",
+  "name": "Mob Money & OP Shop",
+  "description": "اكسب فلوس من قتل الموبات وطور المضاعف من متجر حرف R",
+  "authors": ["You"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.mobmoney.MobMoneyMod"],
+    "client": ["com.mobmoney.client.MobMoneyClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.21",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
